@@ -7,9 +7,9 @@
 - **官方网站**：https://xianyu.kashijie.com
 - **Android App 下载**：https://xianyu.kashijie.com/download/
 - **iOS**：暂不支持
-- **Windows 桌面版**：[下载 .exe](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.0/Kashijie-Xianyu-Tool-1.0.0-win-x64.exe)
-- **macOS Apple Silicon**：[下载 .dmg](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.0/Kashijie-Xianyu-Tool-1.0.0-mac-arm64.dmg)
-- **macOS Intel**：[下载 .dmg](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.0/Kashijie-Xianyu-Tool-1.0.0-mac-x64.dmg)
+- **Windows 桌面版**：[下载 .exe](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.1/Kashijie-Xianyu-Tool-1.0.0-win-x64.exe)
+- **macOS Apple Silicon**：[下载 .dmg](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.1/Kashijie-Xianyu-Tool-1.0.0-mac-arm64.dmg)
+- **macOS Intel**：[下载 .dmg](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.1/Kashijie-Xianyu-Tool-1.0.0-mac-x64.dmg)
 
 桌面版为未签名测试版，macOS Gatekeeper 与 Windows SmartScreen 可能出现安全提示。
 
@@ -82,7 +82,7 @@ MIT
 
 ### macOS
 
-先下载对应架构的 DMG，双击挂载后把 **Kashijie Xianyu Tool** 拖入“应用程序”。Apple Silicon 使用 `mac-arm64`，Intel Mac 使用 `mac-x64`。
+先下载对应架构的 DMG，双击挂载后把 **卡世界闲鱼助手** 拖入“应用程序”。Apple Silicon 使用 `mac-arm64`，Intel Mac 使用 `mac-x64`。
 
 在终端中打开 DMG：
 
@@ -93,8 +93,8 @@ open Kashijie-Xianyu-Tool-1.0.0-mac-arm64.dmg
 确认安装包来源可信后，如遇到未签名应用的拦截，可执行：
 
 ```bash
-xattr -dr com.apple.quarantine "/Applications/Kashijie Xianyu Tool.app"
-open -a "Kashijie Xianyu Tool"
+xattr -dr com.apple.quarantine "/Applications/卡世界闲鱼助手.app"
+open -a "卡世界闲鱼助手"
 ```
 
 Intel Mac 将命令中的 `mac-arm64` 改为 `mac-x64`。
