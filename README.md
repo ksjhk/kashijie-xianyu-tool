@@ -7,6 +7,11 @@
 - **官方网站**：https://xianyu.kashijie.com
 - **Android App 下载**：https://xianyu.kashijie.com/download/
 - **iOS**：暂不支持
+- **Windows 桌面版**：[下载 .exe](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.0/Kashijie-Xianyu-Tool-1.0.0-win-x64.exe)
+- **macOS Apple Silicon**：[下载 .dmg](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.0/Kashijie-Xianyu-Tool-1.0.0-mac-arm64.dmg)
+- **macOS Intel**：[下载 .dmg](https://github.com/ksjhk/kashijie-xianyu-tool/releases/download/v1.0.0/Kashijie-Xianyu-Tool-1.0.0-mac-x64.dmg)
+
+桌面版为未签名测试版，macOS Gatekeeper 与 Windows SmartScreen 可能出现安全提示。
 
 电脑端可直接打开官网使用；Android 用户下载 App 后，按照指引扫码登录闲鱼账号。
 
