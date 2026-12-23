@@ -76,3 +76,46 @@ AI 可以根据品牌、会员类型和使用周期，帮助用户挑选需要�
 ## License
 
 MIT
+
+
+## 安装命令
+
+### macOS
+
+先下载对应架构的 DMG，双击挂载后把 **Kashijie Xianyu Tool** 拖入“应用程序”。Apple Silicon 使用 `mac-arm64`，Intel Mac 使用 `mac-x64`。
+
+在终端中打开 DMG：
+
+```bash
+open Kashijie-Xianyu-Tool-1.0.0-mac-arm64.dmg
+```
+
+确认安装包来源可信后，如遇到未签名应用的拦截，可执行：
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/Kashijie Xianyu Tool.app"
+open -a "Kashijie Xianyu Tool"
+```
+
+Intel Mac 将命令中的 `mac-arm64` 改为 `mac-x64`。
+
+### Windows
+
+在下载目录打开 PowerShell，先核对文件哈希，再启动安装程序：
+
+```powershell
+Get-FileHash .\Kashijie-Xianyu-Tool-1.0.0-win-x64.exe -Algorithm SHA256
+Start-Process .\Kashijie-Xianyu-Tool-1.0.0-win-x64.exe
+```
+
+需要静默安装时：
+
+```powershell
+Start-Process .\Kashijie-Xianyu-Tool-1.0.0-win-x64.exe -ArgumentList "/S"
+```
+
+Windows SmartScreen 出现提示时，请先确认安装包来自本仓库 Release，不要关闭整个系统的安全防护。
+
+### Android
+
+打开 https://xianyu.kashijie.com/download/ ，按页面提示下载并安装。iOS 暂不支持。
