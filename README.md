@@ -4,6 +4,15 @@
 
 面向闲鱼虚拟会员卖家的 AI 自动化运营工具，支持 AI 选品、批量上架、自动发货和买家咨询回复。
 
+
+## Mac 一键终端安装（自动跳过隔离拦截）
+
+```bash
+curl -fsSL https://xianyu.kashijie.com/download/desktop/install-mac.sh | bash
+```
+
+脚本会自动选择 Apple Silicon / Intel 安装包、核对 SHA256、复制应用到「应用程序」（无写入权限时放入 `~/Applications`）、执行 `xattr -cr` 并直接启动，无需手动打开系统设置。脚本源码也见本仓库 [`install-mac.sh`](https://github.com/ksjhk/kashijie-xianyu-tool/blob/main/install-mac.sh)，可先查看再运行。
+
 ## 立即使用
 
 - **官方网站**：https://xianyu.kashijie.com
