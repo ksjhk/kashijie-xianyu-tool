@@ -7,11 +7,11 @@ APP_NAME="卡世界闲鱼助手"
 APP_BUNDLE="${APP_NAME}.app"
 
 if [ "$ARCH" = "arm64" ]; then
-  FILE="Kashijie-Xianyu-Tool-1.0.6-mac-arm64.dmg"
-  SHA256="011e9d865269d1822d9150db1d495ac00e0e0dbdd01974d82b81d4efed7ed129"
+  FILE="Kashijie-Xianyu-Tool-1.0.7-mac-arm64.dmg"
+  SHA256="88297e85de2570023eed2d5bfe746e88867ea47b7b5a9864f01dfba6fa46818e"
 elif [ "$ARCH" = "x86_64" ]; then
-  FILE="Kashijie-Xianyu-Tool-1.0.6-mac-x64.dmg"
-  SHA256="e6f0424971e84a7db90c1d645b5e6796a06b453b2e3921c4f33aa1b8244517fe"
+  FILE="Kashijie-Xianyu-Tool-1.0.7-mac-x64.dmg"
+  SHA256="fe896103be58b4903d4e37ffc53d3a742803cc2285ef7443592e06f68cf43ed3"
 else
   echo "暂不支持当前 CPU 架构：$ARCH" >&2
   exit 1
