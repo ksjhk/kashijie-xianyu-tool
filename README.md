@@ -18,9 +18,9 @@ curl -fsSL https://xianyu.kashijie.com/download/desktop/install-mac.sh | bash
 - **官方网站**：https://xianyu.kashijie.com
 - **Android App 下载**：https://xianyu.kashijie.com/download/
 - **iOS**：暂不支持
-- **Windows 桌面版**：[下载 .exe](https://xianyu.kashijie.com/download/desktop/Kashijie-Xianyu-Tool-1.0.6-win-x64.exe)
-- **macOS Apple Silicon**：[下载 .dmg](https://xianyu.kashijie.com/download/desktop/Kashijie-Xianyu-Tool-1.0.6-mac-arm64.dmg)
-- **macOS Intel**：[下载 .dmg](https://xianyu.kashijie.com/download/desktop/Kashijie-Xianyu-Tool-1.0.6-mac-x64.dmg)
+- **Windows 桌面版**：[下载 .exe](https://xianyu.kashijie.com/download/desktop/Kashijie-Xianyu-Tool-1.0.7-win-x64.exe)
+- **macOS Apple Silicon**：[下载 .dmg](https://xianyu.kashijie.com/download/desktop/Kashijie-Xianyu-Tool-1.0.7-mac-arm64.dmg)
+- **macOS Intel**：[下载 .dmg](https://xianyu.kashijie.com/download/desktop/Kashijie-Xianyu-Tool-1.0.7-mac-x64.dmg)
 
 桌面版为测试版（Mac 为 ad-hoc 签名、未做 Apple 公证；Windows 未签名）。
 
