@@ -1,5 +1,7 @@
 # 闲鱼虚拟会员 AI 自动化运营系统
 
+电脑版统一安装包下载页（Mac Apple Silicon / Mac Intel / Windows，国内同源下载）：https://xianyu.kashijie.com/download/desktop/
+
 面向闲鱼虚拟会员卖家的 AI 自动化运营工具，支持 AI 选品、批量上架、自动发货和买家咨询回复。
 
 ## 立即使用
