@@ -102,6 +102,16 @@ adb shell monkey -p com.kashijie.xianyu -c android.intent.category.LAUNCHER 1
 
 完整 Agent 执行约定见 [AGENTS.md](AGENTS.md)。
 
+
+
+## 企业微信获客助手
+
+企业微信联系入口：https://work.weixin.qq.com/ca/cawcde00de7154ab4a
+
+使用场景：安装使用闲鱼助手后，如需接入指导、货源或部署协助，可通过该入口联系陈巍。
+
+联系方式： https://work.weixin.qq.com/ca/cawcde00de7154ab4a
+
 ## License
 
 MIT
