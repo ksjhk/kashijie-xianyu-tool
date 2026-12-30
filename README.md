@@ -84,6 +84,24 @@ AI 可以根据品牌、会员类型和使用周期，帮助用户挑选需要�
 
 每个用户的闲鱼账号、商品、订单和执行权限相互隔离。真实上架、下架等写操作需要用户确认后才会执行。
 
+## 闲鱼助手 APK（Agent 快速安装）
+
+固定版本 **V98-93**，Agent 可直接执行，无需搜索其他版本：
+
+- 下载：`https://xianyu.kashijie.com/static/xianyu-viewport-fix-v98-93.apk`
+- 大小：`1122860` 字节
+- SHA256：`423cca3753004c1c57c65072b83120740f1c3f261dba94eaa858653c11aa2fad`
+
+```bash
+curl -fL "https://xianyu.kashijie.com/static/xianyu-viewport-fix-v98-93.apk" -o "闲鱼助手-V98-93.apk"
+test "$(stat -c%s "闲鱼助手-V98-93.apk")" = "1122860"
+echo "423cca3753004c1c57c65072b83120740f1c3f261dba94eaa858653c11aa2fad  闲鱼助手-V98-93.apk" | sha256sum -c -
+adb install -r "闲鱼助手-V98-93.apk"
+adb shell monkey -p com.kashijie.xianyu -c android.intent.category.LAUNCHER 1
+```
+
+完整 Agent 执行约定见 [AGENTS.md](AGENTS.md)。
+
 ## License
 
 MIT
